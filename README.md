@@ -1,6 +1,6 @@
 # Hi there! 👋
 
-Welcome to my GitHub corner! My name is **Daniel Capellán Martín**. I am an AI/ML Researcher with a strong focus on deep learning, computer vision, biomedical imaging and biomedical engineering. I mainly develop and publish deep learning methods for medical image analysis — reproducible code, experiments, and papers.
+Welcome to my GitHub corner! My name is **Daniel Capellán Martín**. I am an AI/ML Researcher with a strong focus on deep learning, computer vision, biomedical imaging and biomedical engineering. I mainly develop and publish deep learning methods for biomedical image analysis — reproducible code, experiments, and papers.
 
 ---
 
